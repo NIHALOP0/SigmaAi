@@ -1,0 +1,8 @@
+.gradle/
+gradle-*/
+gradle.zip
+local.properties
+*.apk
+*.aab
+build/
+app/build/
